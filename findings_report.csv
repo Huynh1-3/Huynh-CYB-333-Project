@@ -1,0 +1,10 @@
+Time,Account,Source IP,Rule,Severity,Detail
+2026-11-28 07:55:57,Administrator,,Suspicious PowerShell script block,Medium,Event ID 4104 script block contained: invoke-expression
+2026-11-28 07:56:36,Administrator,,Suspicious PowerShell script block,Medium,Event ID 4104 script block contained: invoke-expression
+2026-11-28 08:03:12,Administrator,,Suspicious PowerShell script block,Medium,Event ID 4104 script block contained: invoke-expression
+2026-11-28 23:26:13,Administrator,,Suspicious PowerShell script block,Medium,Event ID 4104 script block contained: invoke-expression
+2026-11-29 05:15:57,Administrator,,Suspicious PowerShell script block,Medium,Event ID 4104 script block contained: invoke-expression
+2026-11-29 05:24:19,Administrator,,Suspicious PowerShell script block,Medium,Event ID 4104 script block contained: invoke-expression
+2026-11-29 05:31:01,Administrator,,Suspicious PowerShell script block,Medium,Event ID 4104 script block contained: invoke-expression
+2026-12-03 04:08:23,Administrator,,Suspicious PowerShell script block,Medium,Event ID 4104 script block contained: bypass
+2026-12-03 04:16:21,Administrator,,Suspicious PowerShell script block,Medium,Event ID 4104 script block contained: bypass
